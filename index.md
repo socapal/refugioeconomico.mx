@@ -30,6 +30,15 @@ Nuestro objetivo es establecer un puente entre la investigación rigurosa, citab
 
 ## 📊 Última Publicación
 
+### CHIRPS México
+<blockquote class="twitter-tweet"><p lang="es" dir="ltr">De mi tesis de maestría nace CHIRPS México: una herramienta en R para construir paneles municipales de precipitación.
+
+Es el primer paso de Refugio Económico hacia la construcción de infraestructura pública de datos para investigar nuestro territorio.
+
+https://t.co/irmUMD9a8g</p>&mdash; Sebastián Ocampo (@sebasdepapel) <a href="https://x.com/sebasdepapel/status/2127980675899040224?ref_src=twsrc%5Etfw">December 2, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+
 ### [Áreas Naturales Protegidas y bienestar local en México]({{ '/projects/anps-v1/' | relative_url }})
 **Policy Brief REC-PB-001** · Julio de 2026
 
